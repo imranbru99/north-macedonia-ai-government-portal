@@ -1,0 +1,516 @@
+{
+  "name": "North Macedonia",
+  "slug": "north-macedonia",
+  "iso2": "MK",
+  "accent": "#D20000",
+  "capital": "Skopje",
+  "officialName": "Republic of North Macedonia",
+  "tagline": "Skopje desks for the Mickoski government and the municipalities",
+  "population": "About 1.8 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Macedonian",
+    "Albanian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Names Prime Minister Mickoski and President Siljanovska-Davkova",
+    "Uses the Skopje ministries for health, education, interior and local self-government",
+    "Routes by region and municipality, from Centar and Bitola to Tetovo and Shtip"
+  ],
+  "priorityServices": [
+    "health",
+    "education-science",
+    "finance",
+    "internal-affairs",
+    "transport",
+    "agriculture"
+  ],
+  "nationalFocus": "Municipal counters under the Mickoski government, for health, school, tax and social-policy files.",
+  "geo": {
+    "levels": [
+      "Statistical region",
+      "Municipality",
+      "Settlement"
+    ],
+    "regions": [
+      {
+        "name": "Skopje",
+        "districts": [
+          {
+            "name": "Centar",
+            "areas": [
+              "Centar",
+              "Debar Maalo"
+            ]
+          },
+          {
+            "name": "Aerodrom",
+            "areas": [
+              "Aerodrom",
+              "Novo Lisiche"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pelagonia",
+        "districts": [
+          {
+            "name": "Bitola",
+            "areas": [
+              "Bitola",
+              "Bair"
+            ]
+          },
+          {
+            "name": "Prilep",
+            "areas": [
+              "Prilep",
+              "Varosh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Polog",
+        "districts": [
+          {
+            "name": "Tetovo",
+            "areas": [
+              "Tetovo",
+              "Drenovec"
+            ]
+          },
+          {
+            "name": "Gostivar",
+            "areas": [
+              "Gostivar",
+              "Ciglana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "East",
+        "districts": [
+          {
+            "name": "Shtip",
+            "areas": [
+              "Shtip",
+              "Sveti Nikole road"
+            ]
+          },
+          {
+            "name": "Kochani",
+            "areas": [
+              "Kochani",
+              "Orizari"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The Government is elected by the Assembly and is accountable to it. The President is head of state.",
+  "executive": "President Gordana Siljanovska-Davkova is head of state. Hristijan Mickoski of VMRO-DPMNE has been Prime Minister since June 2024 and remains in office. Checked 2 December 2026.",
+  "repoDescription": "North Macedonia citizen desk for the Mickoski government in Skopje, including the Ministry of Health, the Ministry of Education and Science, and the Ministry of Internal Affairs.",
+  "sources": [
+    "https://vlada.mk/",
+    "https://en.wikipedia.org/wiki/Politics_of_North_Macedonia"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry steers public hospitals, the Health Insurance Fund relationship, and primary-care registration. ",
+      "services": [
+        {
+          "name": "Primary-care registration",
+          "description": "Register with a primary-care doctor through the health insurance arrangements in your municipality."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the primary-care doctor for a referral into a public hospital."
+        },
+        {
+          "name": "Health-insurance contribution query",
+          "description": "Ask why a health-insurance contribution is not showing for an employed person."
+        }
+      ],
+      "commonIssues": [
+        "Registration refused because the address is in another municipality",
+        "Referral has no doctor stamp",
+        "Contribution posted under an old employer"
+      ],
+      "documentTips": [
+        "Bring the identity card and proof of the municipal address.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register with a primary-care doctor",
+          "steps": [
+            {
+              "title": "Use the municipality of the address",
+              "body": "Centar and Aerodrom are different offices."
+            },
+            {
+              "title": "Keep the stamped referral",
+              "body": "An unsigned note is not a booking."
+            },
+            {
+              "title": "Quote the month",
+              "body": "The fund will not review a whole career in one visit."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-science",
+      "name": "Ministry of Education and Science",
+      "icon": "GraduationCap",
+      "description": "The ministry covers primary and secondary schools, science policy and the municipal school offices.",
+      "services": [
+        {
+          "name": "Primary-school enrolment",
+          "description": "Enrol a child in a municipal primary school."
+        },
+        {
+          "name": "Diploma verification",
+          "description": "Ask the ministry side to verify a secondary-school diploma."
+        },
+        {
+          "name": "Scholarship status",
+          "description": "Check a state scholarship file already lodged."
+        }
+      ],
+      "commonIssues": [
+        "School says the settlement is outside its area",
+        "Diploma name differs from the identity card",
+        "Status request missing the file number"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity card are required.",
+        "Quote the school, the year and the diploma number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol a child in a municipal school",
+          "steps": [
+            {
+              "title": "Start at the municipal office",
+              "body": "A school cannot invent a place the municipality has not confirmed."
+            },
+            {
+              "title": "Match the identity card",
+              "body": "A later name change needs the change document."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Receipt",
+      "description": "The finance ministry directs the Public Revenue Office for tax numbers, filings and clearances.",
+      "services": [
+        {
+          "name": "Tax-number request",
+          "description": "Request a tax number for a person or a firm from the Public Revenue Office."
+        },
+        {
+          "name": "Tax-clearance for a tender",
+          "description": "Request the clearance a public tender asks for."
+        },
+        {
+          "name": "Debt-instalment request",
+          "description": "Ask whether an assessed tax debt can be paid in instalments."
+        }
+      ],
+      "commonIssues": [
+        "Request refused because the identity number was mistyped",
+        "Clearance older than the tender window",
+        "Request sent without the assessment"
+      ],
+      "documentTips": [
+        "The identity card must be legible.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a tax number",
+          "steps": [
+            {
+              "title": "Match the identity card",
+              "body": "A trading name is not the taxpayer."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A company name can match more than one file."
+            },
+            {
+              "title": "Attach the assessment",
+              "body": "A verbal balance is not a plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "The interior ministry issues identity cards, keeps residence records and provides the police certificate used for jobs and travel.",
+      "services": [
+        {
+          "name": "Identity-card renewal",
+          "description": "Renew an identity card at the interior office for your municipality."
+        },
+        {
+          "name": "Residence-address change",
+          "description": "Report a change of address so the identity record follows the new municipality."
+        },
+        {
+          "name": "Police-conduct certificate",
+          "description": "Request the certificate of conduct an employer or a foreign authority has asked for."
+        }
+      ],
+      "commonIssues": [
+        "Photo rejected",
+        "Record still shows the old municipality",
+        "Certificate purpose does not match the letter"
+      ],
+      "documentTips": [
+        "The office publishes the photo rules. Bring the old card if you have it.",
+        "File the change before you ask another ministry for a letter."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew an identity card",
+          "steps": [
+            {
+              "title": "Book the municipal office",
+              "body": "Bitola will not print a Tetovo card."
+            },
+            {
+              "title": "File the move",
+              "body": "Schools and clinics copy this address."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A certificate for one purpose is not reused for another."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport",
+      "icon": "Bus",
+      "description": "The transport ministry licenses road operators and deals with the transport papers that are not the interior ministry's identity work.",
+      "services": [
+        {
+          "name": "Operator licence",
+          "description": "Apply for a licence to run a bus or freight service."
+        },
+        {
+          "name": "Vehicle-fitness booking",
+          "description": "Book the fitness test a commercial vehicle needs."
+        },
+        {
+          "name": "Road-project status",
+          "description": "Ask which project covers a state road between two towns."
+        }
+      ],
+      "commonIssues": [
+        "Licence still in a previous owner's name",
+        "Station booked in the wrong city",
+        "Local name does not match the project"
+      ],
+      "documentTips": [
+        "The application needs the identity card and the vehicle list.",
+        "Use the station the ministry names."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a transport-operator licence",
+          "steps": [
+            {
+              "title": "Name the municipalities",
+              "body": "A licence that only says the region is returned."
+            },
+            {
+              "title": "Use the official station",
+              "body": "A private garage stamp is not the test."
+            },
+            {
+              "title": "Give both towns",
+              "body": "A settlement nickname is not the project."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Forestry and Water Economy",
+      "icon": "Leaf",
+      "description": "The agriculture ministry registers farms, forestry use and water-economy questions in the municipalities.",
+      "services": [
+        {
+          "name": "Farm register listing",
+          "description": "List a holding on the farm register."
+        },
+        {
+          "name": "Forestry-use paper",
+          "description": "Ask whether a household wood-use paper is required for a forest plot."
+        },
+        {
+          "name": "Irrigation-turn request",
+          "description": "Ask for a turn on a public irrigation system."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only by a village nickname",
+        "Request missing the cadastral hint",
+        "Turn missed because the user list was closed"
+      ],
+      "documentTips": [
+        "Name the municipality and the settlement.",
+        "Describe the settlement and the plot as the cadastre names it."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a holding on the farm register",
+          "steps": [
+            {
+              "title": "Name the settlement",
+              "body": "The register files by municipality."
+            },
+            {
+              "title": "Use the cadastre name",
+              "body": "A hillside nickname is not a plot."
+            },
+            {
+              "title": "Quote the farm number",
+              "body": "A new list is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social",
+      "name": "Ministry of Labour and Social Policy",
+      "icon": "HandHeart",
+      "description": "The labour and social-policy ministry handles employment services, social assistance and pension-start questions that are not the health fund.",
+      "services": [
+        {
+          "name": "Social-assistance application",
+          "description": "Apply for social assistance through the social-work centre for your municipality."
+        },
+        {
+          "name": "Employment-service registration",
+          "description": "Register as unemployed with the employment service."
+        },
+        {
+          "name": "Pension-start enquiry",
+          "description": "Ask when a pension file can be opened."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the household list",
+        "Registration still shows an old employer",
+        "File missing contribution months"
+      ],
+      "documentTips": [
+        "Every member needs an identity document.",
+        "Bring the last employment paper and the identity card."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The centre will not guess who lives at the address."
+            },
+            {
+              "title": "Name the last employer",
+              "body": "A verbal resignation is not the paper."
+            },
+            {
+              "title": "Bring the work papers",
+              "body": "The ministry cannot invent missing months."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local-self-government",
+      "name": "Ministry of Local Self-Government",
+      "icon": "Landmark",
+      "description": "The ministry for local self-government oversees municipalities and the papers that have to start at a municipal counter.",
+      "services": [
+        {
+          "name": "Municipal certificate",
+          "description": "Request a certificate of residence or civil status the municipality issues."
+        },
+        {
+          "name": "Civil-registry copy",
+          "description": "Order a birth or marriage copy from the registry office."
+        },
+        {
+          "name": "Communal-fee question",
+          "description": "Ask the municipality about a communal fee on a property."
+        }
+      ],
+      "commonIssues": [
+        "Certificate rejected by a ministry as too old",
+        "Copy spelling differs from the identity card",
+        "Bill still in a previous owner's name"
+      ],
+      "documentTips": [
+        "The certificate should state the municipality and the date.",
+        "Say whether you need the original entry or a later note."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a municipal residence certificate",
+          "steps": [
+            {
+              "title": "Use the right municipality",
+              "body": "Centar will not certify an Aerodrom address."
+            },
+            {
+              "title": "Say which version",
+              "body": "The wrong version is a second fee."
+            },
+            {
+              "title": "Quote the property",
+              "body": "Paying the bill does not transfer the name."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
